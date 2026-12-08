@@ -1,0 +1,308 @@
+{
+ "char.wawa.sheet": {
+  "file": "characters/wawa-sheet.png",
+  "status": "final",
+  "size": [
+   768,
+   768
+  ],
+  "frames": 1
+ },
+ "portrait.wawa": {
+  "file": "portraits/wawa.png",
+  "status": "temporal",
+  "size": [
+   768,
+   256
+  ],
+  "frames": 1
+ },
+ "char.harpia.sheet": {
+  "file": "characters/harpia-sheet.png",
+  "status": "final",
+  "size": [
+   768,
+   768
+  ],
+  "frames": 1
+ },
+ "portrait.harpia": {
+  "file": "portraits/harpia.png",
+  "status": "temporal",
+  "size": [
+   768,
+   256
+  ],
+  "frames": 1
+ },
+ "char.sloth.sheet": {
+  "file": "characters/sloth-sheet.png",
+  "status": "final",
+  "size": [
+   768,
+   768
+  ],
+  "frames": 1
+ },
+ "portrait.sloth": {
+  "file": "portraits/sloth.png",
+  "status": "temporal",
+  "size": [
+   768,
+   256
+  ],
+  "frames": 1
+ },
+ "char.tucan.sheet": {
+  "file": "characters/tucan-sheet.png",
+  "status": "final",
+  "size": [
+   768,
+   768
+  ],
+  "frames": 1
+ },
+ "portrait.tucan": {
+  "file": "portraits/tucan.png",
+  "status": "temporal",
+  "size": [
+   768,
+   256
+  ],
+  "frames": 1
+ },
+ "building.house": {
+  "file": "buildings/casa.png",
+  "status": "final",
+  "size": [
+   192,
+   192
+  ],
+  "frames": 1
+ },
+ "building.school": {
+  "file": "buildings/escuela.png",
+  "status": "final",
+  "size": [
+   288,
+   240
+  ],
+  "frames": 1
+ },
+ "building.fonda": {
+  "file": "buildings/fonda.png",
+  "status": "final",
+  "size": [
+   192,
+   192
+  ],
+  "frames": 1
+ },
+ "building.minisuper": {
+  "file": "buildings/minisuper.png",
+  "status": "final",
+  "size": [
+   240,
+   192
+  ],
+  "frames": 1
+ },
+ "building.kiosk": {
+  "file": "buildings/quiosco.png",
+  "status": "final",
+  "size": [
+   96,
+   144
+  ],
+  "frames": 1
+ },
+ "terrain.grass": {
+  "file": "terrain/grass.png",
+  "status": "final",
+  "size": [
+   96,
+   96
+  ],
+  "frames": 1
+ },
+ "terrain.road": {
+  "file": "terrain/road.png",
+  "status": "final",
+  "size": [
+   96,
+   96
+  ],
+  "frames": 1
+ },
+ "terrain.plaza": {
+  "file": "terrain/plaza.png",
+  "status": "final",
+  "size": [
+   96,
+   96
+  ],
+  "frames": 1
+ },
+ "terrain.soil": {
+  "file": "terrain/soil.png",
+  "status": "final",
+  "size": [
+   96,
+   96
+  ],
+  "frames": 1
+ },
+ "veg.tree": {
+  "file": "vegetation/palma.png",
+  "status": "final",
+  "size": [
+   96,
+   144
+  ],
+  "frames": 1
+ },
+ "veg.guayacan": {
+  "file": "vegetation/guayacan.png",
+  "status": "placeholder",
+  "size": [
+   144,
+   192
+  ],
+  "frames": 1
+ },
+ "furniture.bench": {
+  "file": "furniture/banca.png",
+  "status": "placeholder",
+  "size": [
+   96,
+   48
+  ],
+  "frames": 1
+ },
+ "furniture.hammock": {
+  "file": "furniture/hamaca.png",
+  "status": "placeholder",
+  "size": [
+   144,
+   96
+  ],
+  "frames": 1
+ },
+ "crop.maiz": {
+  "file": "crops/maiz.png",
+  "status": "final",
+  "size": [
+   288,
+   96
+  ],
+  "frames": 3
+ },
+ "item.maiz": {
+  "file": "items/maiz.png",
+  "status": "placeholder",
+  "size": [
+   192,
+   96
+  ],
+  "frames": 1
+ },
+ "crop.arroz": {
+  "file": "crops/arroz.png",
+  "status": "final",
+  "size": [
+   288,
+   96
+  ],
+  "frames": 3
+ },
+ "item.arroz": {
+  "file": "items/arroz.png",
+  "status": "placeholder",
+  "size": [
+   192,
+   96
+  ],
+  "frames": 1
+ },
+ "crop.platano": {
+  "file": "crops/platano.png",
+  "status": "final",
+  "size": [
+   288,
+   96
+  ],
+  "frames": 3
+ },
+ "item.platano": {
+  "file": "items/platano.png",
+  "status": "placeholder",
+  "size": [
+   192,
+   96
+  ],
+  "frames": 1
+ },
+ "crop.cafe": {
+  "file": "crops/cafe.png",
+  "status": "final",
+  "size": [
+   288,
+   96
+  ],
+  "frames": 3
+ },
+ "item.cafe": {
+  "file": "items/cafe.png",
+  "status": "placeholder",
+  "size": [
+   192,
+   96
+  ],
+  "frames": 1
+ },
+ "ui.coin": {
+  "file": "ui/coin.png",
+  "status": "placeholder",
+  "size": [
+   64,
+   64
+  ],
+  "frames": 1
+ },
+ "ui.energy": {
+  "file": "ui/energy.png",
+  "status": "placeholder",
+  "size": [
+   64,
+   64
+  ],
+  "frames": 1
+ },
+ "ui.xp": {
+  "file": "ui/xp.png",
+  "status": "placeholder",
+  "size": [
+   64,
+   64
+  ],
+  "frames": 1
+ },
+ "ui.material": {
+  "file": "ui/material.png",
+  "status": "placeholder",
+  "size": [
+   64,
+   64
+  ],
+  "frames": 1
+ },
+ "ui.dialog": {
+  "file": "ui/dialogo.png",
+  "status": "placeholder",
+  "size": [
+   192,
+   192
+  ],
+  "frames": 1
+ }
+}

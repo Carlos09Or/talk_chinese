@@ -1,0 +1,497 @@
+[
+ {
+  "n": 3,
+  "hanzi": "你",
+  "pinyin": "nǐ",
+  "es": "tú / usted",
+  "example": {
+   "hanzi": "你是中国人吗？",
+   "pinyin": "Nǐ shì Zhōngguó rén ma?",
+   "es": "¿Tú eres chino?"
+  }
+ },
+ {
+  "n": 142,
+  "hanzi": "好",
+  "pinyin": "hǎo",
+  "es": "bueno / bien",
+  "example": {
+   "hanzi": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "es": "Hoy hace buen tiempo."
+  }
+ },
+ {
+  "n": 1,
+  "hanzi": "我",
+  "pinyin": "wǒ",
+  "es": "yo / me",
+  "example": {
+   "hanzi": "我是学生。",
+   "pinyin": "Wǒ shì xuéshēng.",
+   "es": "Yo soy estudiante."
+  }
+ },
+ {
+  "n": 112,
+  "hanzi": "是",
+  "pinyin": "shì",
+  "es": "ser",
+  "example": {
+   "hanzi": "我是学生。",
+   "pinyin": "Wǒ shì xuéshēng.",
+   "es": "Soy estudiante."
+  }
+ },
+ {
+  "n": 120,
+  "hanzi": "叫",
+  "pinyin": "jiào",
+  "es": "llamarse / llamar",
+  "example": {
+   "hanzi": "你叫什么名字？",
+   "pinyin": "Nǐ jiào shénme míngzi?",
+   "es": "¿Cómo te llamas?"
+  }
+ },
+ {
+  "n": 11,
+  "hanzi": "什么",
+  "pinyin": "shénme",
+  "es": "qué",
+  "example": {
+   "hanzi": "这是什么？",
+   "pinyin": "Zhè shì shénme?",
+   "es": "¿Qué es esto?"
+  }
+ },
+ {
+  "n": 100,
+  "hanzi": "名字",
+  "pinyin": "míngzi",
+  "es": "nombre",
+  "example": {
+   "hanzi": "这是我的名字。",
+   "pinyin": "Zhè shì wǒ de míngzi.",
+   "es": "Este es mi nombre."
+  }
+ },
+ {
+  "n": 41,
+  "hanzi": "吗",
+  "pinyin": "ma",
+  "es": "partícula de pregunta",
+  "example": {
+   "hanzi": "你是学生吗？",
+   "pinyin": "Nǐ shì xuéshēng ma?",
+   "es": "¿Eres estudiante?"
+  }
+ },
+ {
+  "n": 33,
+  "hanzi": "很",
+  "pinyin": "hěn",
+  "es": "muy",
+  "example": {
+   "hanzi": "我很好。",
+   "pinyin": "Wǒ hěn hǎo.",
+   "es": "Estoy muy bien."
+  }
+ },
+ {
+  "n": 106,
+  "hanzi": "谢谢",
+  "pinyin": "xièxie",
+  "es": "gracias",
+  "example": {
+   "hanzi": "谢谢你。",
+   "pinyin": "Xièxie nǐ.",
+   "es": "Gracias."
+  }
+ },
+ {
+  "n": 108,
+  "hanzi": "再见",
+  "pinyin": "zàijiàn",
+  "es": "adiós / hasta luego",
+  "example": {
+   "hanzi": "明天见，再见！",
+   "pinyin": "Míngtiān jiàn, zàijiàn!",
+   "es": "Nos vemos mañana. ¡Adiós!"
+  }
+ },
+ {
+  "n": 74,
+  "hanzi": "老师",
+  "pinyin": "lǎoshī",
+  "es": "profesor/a",
+  "example": {
+   "hanzi": "她是我的老师。",
+   "pinyin": "Tā shì wǒ de lǎoshī.",
+   "es": "Ella es mi profesora."
+  }
+ },
+ {
+  "n": 75,
+  "hanzi": "学生",
+  "pinyin": "xuéshēng",
+  "es": "estudiante",
+  "example": {
+   "hanzi": "我是学生。",
+   "pinyin": "Wǒ shì xuéshēng.",
+   "es": "Soy estudiante."
+  }
+ },
+ {
+  "n": 77,
+  "hanzi": "朋友",
+  "pinyin": "péngyou",
+  "es": "amigo/a",
+  "example": {
+   "hanzi": "她是我的朋友。",
+   "pinyin": "Tā shì wǒ de péngyou.",
+   "es": "Ella es mi amiga."
+  }
+ },
+ {
+  "n": 16,
+  "hanzi": "一",
+  "pinyin": "yī",
+  "es": "uno",
+  "example": {
+   "hanzi": "今天是一号。",
+   "pinyin": "Jīntiān shì yī hào.",
+   "es": "Hoy es día 1."
+  }
+ },
+ {
+  "n": 17,
+  "hanzi": "二",
+  "pinyin": "èr",
+  "es": "dos",
+  "example": {
+   "hanzi": "今天是二号。",
+   "pinyin": "Jīntiān shì èr hào.",
+   "es": "Hoy es día 2."
+  }
+ },
+ {
+  "n": 18,
+  "hanzi": "三",
+  "pinyin": "sān",
+  "es": "tres",
+  "example": {
+   "hanzi": "今天是三号。",
+   "pinyin": "Jīntiān shì sān hào.",
+   "es": "Hoy es día 3."
+  }
+ },
+ {
+  "n": 19,
+  "hanzi": "四",
+  "pinyin": "sì",
+  "es": "cuatro",
+  "example": {
+   "hanzi": "今天是四号。",
+   "pinyin": "Jīntiān shì sì hào.",
+   "es": "Hoy es día 4."
+  }
+ },
+ {
+  "n": 20,
+  "hanzi": "五",
+  "pinyin": "wǔ",
+  "es": "cinco",
+  "example": {
+   "hanzi": "今天是五号。",
+   "pinyin": "Jīntiān shì wǔ hào.",
+   "es": "Hoy es día 5."
+  }
+ },
+ {
+  "n": 21,
+  "hanzi": "六",
+  "pinyin": "liù",
+  "es": "seis",
+  "example": {
+   "hanzi": "今天是六号。",
+   "pinyin": "Jīntiān shì liù hào.",
+   "es": "Hoy es día 6."
+  }
+ },
+ {
+  "n": 22,
+  "hanzi": "七",
+  "pinyin": "qī",
+  "es": "siete",
+  "example": {
+   "hanzi": "今天是七号。",
+   "pinyin": "Jīntiān shì qī hào.",
+   "es": "Hoy es día 7."
+  }
+ },
+ {
+  "n": 23,
+  "hanzi": "八",
+  "pinyin": "bā",
+  "es": "ocho",
+  "example": {
+   "hanzi": "今天是八号。",
+   "pinyin": "Jīntiān shì bā hào.",
+   "es": "Hoy es día 8."
+  }
+ },
+ {
+  "n": 24,
+  "hanzi": "九",
+  "pinyin": "jiǔ",
+  "es": "nueve",
+  "example": {
+   "hanzi": "今天是九号。",
+   "pinyin": "Jīntiān shì jiǔ hào.",
+   "es": "Hoy es día 9."
+  }
+ },
+ {
+  "n": 25,
+  "hanzi": "十",
+  "pinyin": "shí",
+  "es": "diez",
+  "example": {
+   "hanzi": "今天是十号。",
+   "pinyin": "Jīntiān shì shí hào.",
+   "es": "Hoy es día 10."
+  }
+ },
+ {
+  "n": 26,
+  "hanzi": "个",
+  "pinyin": "gè",
+  "es": "clasificador general",
+  "example": {
+   "hanzi": "一个人。",
+   "pinyin": "Yí ge rén.",
+   "es": "Una persona."
+  }
+ },
+ {
+  "n": 89,
+  "hanzi": "钱",
+  "pinyin": "qián",
+  "es": "dinero",
+  "example": {
+   "hanzi": "我没有钱。",
+   "pinyin": "Wǒ méiyǒu qián.",
+   "es": "No tengo dinero."
+  }
+ },
+ {
+  "n": 30,
+  "hanzi": "块",
+  "pinyin": "kuài",
+  "es": "pieza / trozo; yuan coloquial",
+  "example": {
+   "hanzi": "十块钱。",
+   "pinyin": "Shí kuài qián.",
+   "es": "Diez yuanes."
+  }
+ },
+ {
+  "n": 129,
+  "hanzi": "买",
+  "pinyin": "mǎi",
+  "es": "comprar",
+  "example": {
+   "hanzi": "我买苹果。",
+   "pinyin": "Wǒ mǎi píngguǒ.",
+   "es": "Compro manzanas."
+  }
+ },
+ {
+  "n": 12,
+  "hanzi": "多少",
+  "pinyin": "duōshao",
+  "es": "cuánto / cuántos",
+  "example": {
+   "hanzi": "这个多少钱？",
+   "pinyin": "Zhège duōshao qián?",
+   "es": "¿Cuánto cuesta esto?"
+  }
+ },
+ {
+  "n": 124,
+  "hanzi": "吃",
+  "pinyin": "chī",
+  "es": "comer",
+  "example": {
+   "hanzi": "我吃苹果。",
+   "pinyin": "Wǒ chī píngguǒ.",
+   "es": "Como manzanas."
+  }
+ },
+ {
+  "n": 125,
+  "hanzi": "喝",
+  "pinyin": "hē",
+  "es": "beber",
+  "example": {
+   "hanzi": "我喝水。",
+   "pinyin": "Wǒ hē shuǐ.",
+   "es": "Tomo agua."
+  }
+ },
+ {
+  "n": 82,
+  "hanzi": "水",
+  "pinyin": "shuǐ",
+  "es": "agua",
+  "example": {
+   "hanzi": "我喝水。",
+   "pinyin": "Wǒ hē shuǐ.",
+   "es": "Tomo agua."
+  }
+ },
+ {
+  "n": 87,
+  "hanzi": "茶",
+  "pinyin": "chá",
+  "es": "té",
+  "example": {
+   "hanzi": "我喝茶。",
+   "pinyin": "Wǒ hē chá.",
+   "es": "Tomo té."
+  }
+ },
+ {
+  "n": 84,
+  "hanzi": "米饭",
+  "pinyin": "mǐfàn",
+  "es": "arroz cocido",
+  "example": {
+   "hanzi": "我吃米饭。",
+   "pinyin": "Wǒ chī mǐfàn.",
+   "es": "Como arroz."
+  }
+ },
+ {
+  "n": 83,
+  "hanzi": "菜",
+  "pinyin": "cài",
+  "es": "plato / verdura",
+  "example": {
+   "hanzi": "我喜欢吃中国菜。",
+   "pinyin": "Wǒ xǐhuan chī Zhōngguó cài.",
+   "es": "Me gusta la comida china."
+  }
+ },
+ {
+  "n": 137,
+  "hanzi": "喜欢",
+  "pinyin": "xǐhuan",
+  "es": "gustar",
+  "example": {
+   "hanzi": "我喜欢看电影。",
+   "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+   "es": "Me gusta ver películas."
+  }
+ },
+ {
+  "n": 44,
+  "hanzi": "家",
+  "pinyin": "jiā",
+  "es": "casa / hogar",
+  "example": {
+   "hanzi": "我在家。",
+   "pinyin": "Wǒ zài jiā.",
+   "es": "Estoy en casa."
+  }
+ },
+ {
+  "n": 70,
+  "hanzi": "爸爸",
+  "pinyin": "bàba",
+  "es": "papá",
+  "example": {
+   "hanzi": "我爸爸是医生。",
+   "pinyin": "Wǒ bàba shì yīshēng.",
+   "es": "Mi papá es médico."
+  }
+ },
+ {
+  "n": 71,
+  "hanzi": "妈妈",
+  "pinyin": "māma",
+  "es": "mamá",
+  "example": {
+   "hanzi": "我妈妈是老师。",
+   "pinyin": "Wǒ māma shì lǎoshī.",
+   "es": "Mi mamá es profesora."
+  }
+ },
+ {
+  "n": 101,
+  "hanzi": "书",
+  "pinyin": "shū",
+  "es": "libro",
+  "example": {
+   "hanzi": "这是一本书。",
+   "pinyin": "Zhè shì yì běn shū.",
+   "es": "Este es un libro."
+  }
+ },
+ {
+  "n": 49,
+  "hanzi": "中国",
+  "pinyin": "Zhōngguó",
+  "es": "China",
+  "example": {
+   "hanzi": "我在中国学习汉语。",
+   "pinyin": "Wǒ zài Zhōngguó xuéxí Hànyǔ.",
+   "es": "Estudio chino en China."
+  }
+ },
+ {
+  "n": 99,
+  "hanzi": "人",
+  "pinyin": "rén",
+  "es": "persona",
+  "example": {
+   "hanzi": "他是中国人。",
+   "pinyin": "Tā shì Zhōngguó rén.",
+   "es": "Él es chino."
+  }
+ },
+ {
+  "n": 56,
+  "hanzi": "今天",
+  "pinyin": "jīntiān",
+  "es": "hoy",
+  "example": {
+   "hanzi": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "es": "Hoy hace buen tiempo."
+  }
+ },
+ {
+  "n": 95,
+  "hanzi": "天气",
+  "pinyin": "tiānqì",
+  "es": "clima / tiempo",
+  "example": {
+   "hanzi": "今天天气很好。",
+   "pinyin": "Jīntiān tiānqì hěn hǎo.",
+   "es": "Hoy hace buen tiempo."
+  }
+ },
+ {
+  "n": 148,
+  "hanzi": "热",
+  "pinyin": "rè",
+  "es": "caliente / calor",
+  "example": {
+   "hanzi": "今天很热。",
+   "pinyin": "Jīntiān hěn rè.",
+   "es": "Hoy hace calor."
+  }
+ }
+]

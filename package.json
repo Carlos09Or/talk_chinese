@@ -1,0 +1,25 @@
+{
+  "name": "chinese_app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "llm": "bash tools/llm.sh",
+    "eval:npc": "node tools/npc_eval.ts"
+  },
+  "dependencies": {
+    "@wllama/wllama": "^4.0.0",
+    "@wllama/wllama-compat": "^4.0.0",
+    "hanzi-writer": "^3.7.3",
+    "pinyin-pro": "^3.29.5",
+    "ts-fsrs": "^5.4.2"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vite": "^8.4.1"
+  }
+}

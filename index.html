@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#12624f">
+  <link rel="manifest" href="./app.webmanifest">
+  <link rel="icon" href="./assets/portraits/wawa.png">
+  <title>chinese_app · Mundo Intercultural</title>
+</head>
+<body>
+  <canvas id="world" aria-label="Mapa del pueblo"></canvas>
+  <header id="hud"></header>
+  <button id="prompt" hidden></button>
+  <button id="menu" aria-label="Menú">☰</button>
+  <div id="toast" role="status"></div>
+  <div id="modal" hidden><section id="sheet" role="dialog"></section></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
